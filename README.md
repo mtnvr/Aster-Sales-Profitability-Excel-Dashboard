@@ -8,7 +8,7 @@ A two-page interactive Excel dashboard (PivotTables, slicers and charts) analysi
 - 120,000 sales lines, 1 January 2024 to 31 December 2025, in PKR (excluding tax)
 - 4 regions, 12 cities, 4 channels (General Trade, Modern Trade, Wholesale, E-commerce), 240 customer accounts, 30 SKUs in 6 categories
 - Contribution = Net sales - COGS - Fulfilment cost (before fixed overheads)
-- Dataset provided as part of a course exercise: [add the course or source name here]
+
 
 ## Tools Used
 Excel · PivotTables · slicers (shared across both pages) · PivotCharts and combo charts · data-validation checks · written insights and recommendations
@@ -33,7 +33,7 @@ Recommendations (from the dashboard)
 
 
 
-The full dashboard is also available as a PDF: [Aster_Consumer_Products_Dashboard.pdf](Aster_Consumer_Products_Dashboard.pdf)
+The full dashboard is also available as a PDF
 
 Files
 ```

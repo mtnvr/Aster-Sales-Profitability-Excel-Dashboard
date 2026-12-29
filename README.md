@@ -1,45 +1,35 @@
-# Aster Consumer Products: Excel Sales and Profitability Dashboard
+# Excel Sales Dashboard (Formula-Based, No PivotTables)
 
-A two-page interactive Excel dashboard (PivotTables, slicers and charts) analysing two years of sales for a fictional consumer-goods company. It answers where sales and margin come from, how promotions affect profitability, and where returns and stock shortfalls cost money.
+An interactive Excel dashboard built entirely with formulas and linked charts, with no PivotTables or PivotCharts. It analyses about 58,000 order lines from a multi-country product sales database across January to August 2019.
 
-> **Note:** this is a training project built on a **synthetic dataset** (a fictional FMCG company). It is not client work and the figures are not real.
+> **Note:** this is a course final project, not client work.
 
-## Dataset
-- 120,000 sales lines, 1 January 2024 to 31 December 2025, in PKR (excluding tax)
-- 4 regions, 12 cities, 4 channels (General Trade, Modern Trade, Wholesale, E-commerce), 240 customer accounts, 30 SKUs in 6 categories
-- Contribution = Net sales - COGS - Fulfilment cost (before fixed overheads)
+## What the Dashboard Shows
+- **KPIs:** Total Revenue Rs 3,599,005 | Total Net Profit Rs 1,576,357 | Net Profit Margin 43.8% | Total Orders 49,994
+- **Monthly Revenue vs Net Profit** (combo chart) with a **Category dropdown** (including "All Categories")
+- **Revenue contribution by Supervisor** (pie chart) with a **Month dropdown** (including "All Months")
+- **Top 5 months by net profit, split by channel** (Retail, Online, Distributor)
+- **Net profit contribution of the top 5 products**
+- **Revenue and revenue per order by salesperson**
+- Auto-generated insight captions that update with the dropdowns
 
+## Key Findings
+- Revenue peaks in **July 2019 at Rs 774,625**, and net profit is **43.8%** of revenue overall.
+- **Diego Araujo** is the top supervisor with 43.0% of revenue, followed by Diogo Carvalho with 39%.
+- **Wheat Flour** is the largest contributor to profit among the top 5 products (34%), followed by Oil (24%).
+- Revenue grows steadily from January to July before easing in August.
+
+## Skills Demonstrated
+- Formulas for cost, revenue, gross profit, discount and net profit
+- `LEFT`, `MID` and `RIGHT` with dynamic positions to split text fields into area code, country and postal code
+- Conditional formulas that classify profit into four buckets
+- `INDEX` and `MATCH` lookups and an employee lookup section
+- Summary tables by employee, product, country, channel and month
+- Dropdown-driven summaries that update the charts automatically
+- Combo, pie, clustered and 100% stacked charts, with a consistent theme across the workbook
 
 ## Tools Used
-Excel · PivotTables · slicers (shared across both pages) · PivotCharts and combo charts · data-validation checks · written insights and recommendations
-
-## Dashboard Pages
-1. Commercial Overview - net sales, contribution, contribution margin, year-over-year growth, monthly comparison, category mix, regional contribution, top 10 SKUs
-2. Profitability and Service - weighted discount, unit return rate, fill rate, return credit, promotion economics, returns by reason, category fill rate, region by channel margin
-
-**Key Findings (2025 baseline)**
-- PKR 1,377.1m net sales and PKR 538.1m contribution (39.1% margin), with sales up 15.4% on 2024. Every month of 2025 beat the same month of 2024.
-- Laundry leads sales at PKR 355.2m (25.8%), while Packaged Foods has the lowest margin (21.7%).
-- Central region has the highest contribution (PKR 189.2m). The top 10 SKUs deliver 56.9% of sales.
-- Price promotions earn a 31.7% margin versus 43.8% with no promotion. The dashboard notes this is not proof of cause and recommends testing before acting.
-- Fill rate is 99.0%, but Hair Care is lowest at 98.5% and weakest in the West (96.3%), which points to a supply shortfall rather than weak demand.
-- Returns cost PKR 18.4m (1.3% of units).** Damage is the top reason at PKR 6.14m (33.3%).
-- Best margin: West x Wholesale (41.0%). Weakest: South x E-commerce (27.4%).**
-
-Recommendations (from the dashboard)
-- Prioritise Skin Care and Hair Care SKUs in Central and South, where growth is highest.
-- Review price promotion depth in E-commerce and Packaged Foods.
-- Rebuild Hair Care safety stock in the West and tighten packing to reduce damaged returns.
+Excel (formula-based summary tables, data validation dropdowns, charts)
 
 
-
-The full dashboard is also available as a PDF
-
-Files
-```
-aster-consumer-products-excel-dashboard/
-├── screenshots/
-├── Aster_Consumer_Products_Dashboard.pdf
-└── README.md
-```
-The Excel workbook (about 28 MB) is not stored in this repository. It is available on request.
+The Excel workbook (about 13 MB) is not stored in this repository. It is available on request.
